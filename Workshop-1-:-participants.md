@@ -21,12 +21,10 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 # Visiting participants: 7 (4)
 
 - Jesus Fernandez-Villaverde (status unknown): from Philadelphia
-- mysterious guy from Canada (status unknown)
 - Mario Miranda (confirmed) : from Columbus
 - Aguilar Romero (confirmed) : from Columbus
 - Spencer Lyon (confirmed) : NY
 - Chase Coleman (confirmed) : NY
-- Russ Cooper (status unknown) : Saint Louis
 
 # Local : 7 (1)
 
