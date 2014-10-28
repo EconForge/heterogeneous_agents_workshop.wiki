@@ -13,14 +13,15 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 # Organizers: 5 (5)
 
 - Chris Carroll
-- Michel Juillard
+- Michel Juillard (Paris)
 - Doug Laxton
 - Nathan Palmer
 - Pablo Winant
 
-# Visiting participants: 7 (4)
+# Visiting participants: 6 (4)
 
 - Jesus Fernandez-Villaverde (status unknown): from Philadelphia
+- Eric Young (unknown) Charlottesville
 - Mario Miranda (confirmed) : from Columbus
 - Aguilar Romero (confirmed) : from Columbus
 - Spencer Lyon (confirmed) : NY
