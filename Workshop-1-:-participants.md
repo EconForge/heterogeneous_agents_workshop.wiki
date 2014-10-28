@@ -13,26 +13,28 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 # Organizers: 5 (5)
 
 - Chris Carroll
-- Michel Juillard (Paris)
+- Michel Juillard
 - Doug Laxton
 - Nathan Palmer
 - Pablo Winant
 
 # Visiting participants: 6 (4)
 
-- Jesus Fernandez-Villaverde (status unknown): from Philadelphia
-- Eric Young (unknown) Charlottesville
-- Mario Miranda (confirmed) : from Columbus
-- Aguilar Romero (confirmed) : from Columbus
-- Spencer Lyon (confirmed) : NY
-- Chase Coleman (confirmed) : NY
+- Jesus Villaverde, jesusfv@econ.upenn.edu (unknown), from Philadelphia
+- Eric Young, ey2d@virginia.edu, (unknown)
+- Mario Miranda, miranda.4@osu.edu (confirmed) : from Columbus
+- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (confirmed) : from Columbus
+- Spencer Lyon, spencerlyon2@gmail.com,  (confirmed) : NY
+- Chase Coleman, cc7768@gmail.com, (confirmed) : NY
 
 # Local : 7 (1)
 
-- Sylvain Corlay (confirmed)
-- John Rust (status unknown)
-- Matt White (status unknown)
-- Bob Tetlow (status unknown)
-- Gary Anderson (status unknown)
-- Benjamin Kay (status unknown)
+- Sylvain Corlay, scorlay@bloomberg.net, (confirmed)
+- Benjamin Kay, benjaminkay@gmail.com, (unknown)
+- Gary Anderson, gary.anderson@frb.gov, (unknown)
+- John Rust, jr1393@georgetown.edu, (status unknown)
+- Matthew White, mnwhite@gmail.com, (status unknown)
+- Bob Tetlow, robert.j.tetlow@frb.gov, (status unknown)
+- Yuya Takahashi, ytakahashi@jhu.edu, (unknown)
+
 - Bill Shelton (status unknown)
