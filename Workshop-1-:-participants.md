@@ -27,14 +27,17 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - Spencer Lyon, spencerlyon2@gmail.com,  (confirmed) : NY
 - Chase Coleman, cc7768@gmail.com, (confirmed) : NY
 
-# Local : 7 (1)
+# Local : 7 (2)
 
 - Sylvain Corlay, scorlay@bloomberg.net, (confirmed)
-- Benjamin Kay, benjaminkay@gmail.com, (unknown)
+- Benjamin Kay, benjaminkay@gmail.com, (confirmed)
 - Gary Anderson, gary.anderson@frb.gov, (unknown)
 - John Rust, jr1393@georgetown.edu, (status unknown)
 - Matthew White, mnwhite@gmail.com, (status unknown)
 - Bob Tetlow, robert.j.tetlow@frb.gov, (status unknown)
 - Yuya Takahashi, ytakahashi@jhu.edu, (unknown)
-
-- Bill Shelton (status unknown)
+- Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)
+- Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)
+- William Peterman, Board, (william.b.peterman@frb.gov) (unknown)
+- Rob Axtell, Mason, (rax222@gmu.edu) (unknown)
+- Bill Shelton (William.Shelton@cfpb.gov) (status unknown)
