@@ -20,21 +20,21 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 
 # Visiting participants: 6 (4)
 
-- Jesus Villaverde, jesusfv@econ.upenn.edu (unknown), from Philadelphia
-- Eric Young, ey2d@virginia.edu, (unknown)
-- Mario Miranda, miranda.4@osu.edu (confirmed) : from Columbus
-- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (confirmed) : from Columbus
-- Spencer Lyon, spencerlyon2@gmail.com,  (confirmed) : NY
-- Chase Coleman, cc7768@gmail.com, (confirmed) : NY
+- Mario Miranda, miranda.4@osu.edu (unofficial confirmed) : from Columbus
+- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (unofficial confirmed) : from Columbus
+- Spencer Lyon, spencerlyon2@gmail.com,  (unofficial confirmed) : NY
+- Chase Coleman, cc7768@gmail.com, (unofficial confirmed) : NY
+- Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia
+- Eric Young, ey2d@virginia.edu, (No)
 
-# Local : 7 (2)
+# Local : 7 (4)
 
-- Sylvain Corlay, scorlay@bloomberg.net, (confirmed)
-- Benjamin Kay, benjaminkay@gmail.com, (confirmed)
+- Sylvain Corlay, scorlay@bloomberg.net, (unofficial confirmed)
+- Benjamin Kay, benjaminkay@gmail.com, (unofficial confirmed)
 - Gary Anderson, gary.anderson@frb.gov, (unknown)
 - John Rust, jr1393@georgetown.edu, (status unknown)
-- Matthew White, mnwhite@gmail.com, (status unknown)
-- Bob Tetlow, robert.j.tetlow@frb.gov, (status unknown)
+- Matthew White, mnwhite@gmail.com, (unofficial confirmed)
+- Bob Tetlow, robert.j.tetlow@frb.gov, (unofficial tentative confirmed)
 - Yuya Takahashi, ytakahashi@jhu.edu, (unknown)
 - Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)
 - Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)
