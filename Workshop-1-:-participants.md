@@ -24,10 +24,10 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (unofficial confirmed) : from Columbus [PW]
 - Spencer Lyon, spencerlyon2@gmail.com,  (unofficial confirmed) : NY  [NMP; PW cc]
 - Chase Coleman, cc7768@gmail.com, (unofficial confirmed) : NY  [NMP; PW cc]
-- Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia
-- Eric Young, ey2d@virginia.edu, (No)
+- ~~Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia~~
+- ~~Eric Young, ey2d@virginia.edu, (No)~~
 
-# Local : 7 (4)
+# Local : 12 (5)
 
 - Sylvain Corlay, scorlay@bloomberg.net, (unofficial confirmed)  [PW]
 - Benjamin Kay, benjaminkay@gmail.com, (unofficial confirmed)  [CDC]
@@ -40,4 +40,4 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)  [CDC]
 - William Peterman, Board, (william.b.peterman@frb.gov) (unknown) [CDC]
 - Rob Axtell, Mason, (rax222@gmu.edu) (unknown)  [NMP]
-- Bill Shelton (William.Shelton@cfpb.gov) (status unknown)  [NMP]
+- Bill Shelton (William.Shelton@cfpb.gov) (unofficial confirmed)  [NMP]
