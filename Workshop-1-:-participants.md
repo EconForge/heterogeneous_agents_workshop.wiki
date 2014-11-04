@@ -13,31 +13,31 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 # Organizers: 5 (5)
 
 - Chris Carroll
-- Michel Juillard
-- Doug Laxton
+- Michel Juillard [PW]
+- Doug Laxton [PW]
 - Nathan Palmer
 - Pablo Winant
 
 # Visiting participants: 6 (4)
 
-- Mario Miranda, miranda.4@osu.edu (unofficial confirmed) : from Columbus
-- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (unofficial confirmed) : from Columbus
-- Spencer Lyon, spencerlyon2@gmail.com,  (unofficial confirmed) : NY
-- Chase Coleman, cc7768@gmail.com, (unofficial confirmed) : NY
+- Mario Miranda, miranda.4@osu.edu (unofficial confirmed) : from Columbus  [PW]
+- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (unofficial confirmed) : from Columbus [PW]
+- Spencer Lyon, spencerlyon2@gmail.com,  (unofficial confirmed) : NY  [NMP; PW cc]
+- Chase Coleman, cc7768@gmail.com, (unofficial confirmed) : NY  [NMP; PW cc]
 - Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia
 - Eric Young, ey2d@virginia.edu, (No)
 
 # Local : 7 (4)
 
-- Sylvain Corlay, scorlay@bloomberg.net, (unofficial confirmed)
-- Benjamin Kay, benjaminkay@gmail.com, (unofficial confirmed)
-- Gary Anderson, gary.anderson@frb.gov, (unknown)
-- John Rust, jr1393@georgetown.edu, (status unknown)
-- Matthew White, mnwhite@gmail.com, (unofficial confirmed)
-- Bob Tetlow, robert.j.tetlow@frb.gov, (unofficial tentative confirmed)
-- Yuya Takahashi, ytakahashi@jhu.edu, (unknown)
-- Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)
-- Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)
-- William Peterman, Board, (william.b.peterman@frb.gov) (unknown)
-- Rob Axtell, Mason, (rax222@gmu.edu) (unknown)
-- Bill Shelton (William.Shelton@cfpb.gov) (status unknown)
+- Sylvain Corlay, scorlay@bloomberg.net, (unofficial confirmed)  [PW]
+- Benjamin Kay, benjaminkay@gmail.com, (unofficial confirmed)  [CDC]
+- Gary Anderson, gary.anderson@frb.gov, (unknown)  [CDC]
+- John Rust, jr1393@georgetown.edu, (status unknown)  [CDC]
+- Matthew White, mnwhite@gmail.com, (unofficial confirmed)  [CDC]
+- Bob Tetlow, robert.j.tetlow@frb.gov, (unofficial tentative confirmed) [CDC]
+- Yuya Takahashi, ytakahashi@jhu.edu, (unknown) [CDC]
+- Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)  [NMP]
+- Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)  [CDC]
+- William Peterman, Board, (william.b.peterman@frb.gov) (unknown) [CDC]
+- Rob Axtell, Mason, (rax222@gmu.edu) (unknown)  [NMP]
+- Bill Shelton (William.Shelton@cfpb.gov) (status unknown)  [NMP]
