@@ -1,6 +1,7 @@
 # Informal workshop on Building Tools for Heterogeneous Agents Modeling
 
 This workshop is organized at the IMF by  Chris Carroll, Michel Juillard, Doug Laxton, Nathan Palmer and Pablo Winant.
+
 The first talk by Chris Carroll, will intend to introduce Heterogeneous Agents Modeling to a general audience.
 
 The rest of the day, will consist in informal roundtables, aimed at discussing their practical implementation. Here is a tentative program:
