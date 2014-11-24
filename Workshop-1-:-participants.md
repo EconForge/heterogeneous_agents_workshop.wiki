@@ -20,7 +20,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 
 # Visiting participants: 6 (4)
 
-- Mario Miranda, miranda.4@osu.edu (unofficial confirmed) : from Columbus  [PW]
+- ~~Mario Miranda, miranda.4@osu.edu (unofficial confirmed) : from Columbus  [PW]
 - Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (unofficial confirmed) : from Columbus [PW]
 - Spencer Lyon, spencerlyon2@gmail.com,  (unofficial confirmed) : NY  [NMP; PW cc]
 - Chase Coleman, cc7768@gmail.com, (unofficial confirmed) : NY  [NMP; PW cc]
