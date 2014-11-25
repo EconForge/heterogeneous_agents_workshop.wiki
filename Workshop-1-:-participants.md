@@ -27,7 +27,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - ~~Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia~~
 - ~~Eric Young, ey2d@virginia.edu, (No)~~
 
-# Local Area: 12 (7)
+# Local Area: 12 (8)
 
 - Sylvain Corlay, scorlay@bloomberg.net, (confirmed)  [PW]
 - Benjamin Kay, benjaminkay@gmail.com, (confirmed)  [CDC]
@@ -35,7 +35,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - John Rust, jr1393@georgetown.edu, (status unknown)  [CDC]
 - Matthew White, mnwhite@gmail.com, (confirmed)  [CDC]
 - Bob Tetlow, robert.j.tetlow@frb.gov, (unofficial tentative confirmed) [CDC]
-- Yuya Takahashi, ytakahashi@jhu.edu, (unknown) [CDC]
+- Yuya Takahashi, ytakahashi@jhu.edu, (confirmed) [CDC]
 - Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)  [NMP]
 - Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)  [CDC]
 - William Peterman, Board, (william.b.peterman@frb.gov) (confirmed) [CDC]
