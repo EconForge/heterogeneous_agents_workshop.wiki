@@ -20,24 +20,24 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 
 # Visiting participants: 6 (4)
 
-- ~~Mario Miranda, miranda.4@osu.edu (unofficial confirmed) : from Columbus  [PW]
-- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (unofficial confirmed) : from Columbus [PW]
-- Spencer Lyon, spencerlyon2@gmail.com,  (unofficial confirmed) : NY  [NMP; PW cc]
-- Chase Coleman, cc7768@gmail.com, (unofficial confirmed) : NY  [NMP; PW cc]
+- ~~Mario Miranda, miranda.4@osu.edu (canceled) : from Columbus  [PW]
+- Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (confirmed) : from Columbus [PW]
+- Spencer Lyon, spencerlyon2@gmail.com,  (confirmed) : NY  [NMP; PW cc]
+- Chase Coleman, cc7768@gmail.com, (confirmed) : NY  [NMP; PW cc]
 - ~~Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia~~
 - ~~Eric Young, ey2d@virginia.edu, (No)~~
 
 # Local : 12 (5)
 
-- Sylvain Corlay, scorlay@bloomberg.net, (unofficial confirmed)  [PW]
-- Benjamin Kay, benjaminkay@gmail.com, (unofficial confirmed)  [CDC]
-- Gary Anderson, gary.anderson@frb.gov, (unknown)  [CDC]
+- Sylvain Corlay, scorlay@bloomberg.net, (confirmed)  [PW]
+- Benjamin Kay, benjaminkay@gmail.com, (confirmed)  [CDC]
+- Gary Anderson, gary.anderson@frb.gov, (confirmed)  [CDC]
 - John Rust, jr1393@georgetown.edu, (status unknown)  [CDC]
-- Matthew White, mnwhite@gmail.com, (unofficial confirmed)  [CDC]
+- Matthew White, mnwhite@gmail.com, (confirmed)  [CDC]
 - Bob Tetlow, robert.j.tetlow@frb.gov, (unofficial tentative confirmed) [CDC]
 - Yuya Takahashi, ytakahashi@jhu.edu, (unknown) [CDC]
 - Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)  [NMP]
 - Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)  [CDC]
-- William Peterman, Board, (william.b.peterman@frb.gov) (unknown) [CDC]
-- Rob Axtell, Mason, (rax222@gmu.edu) (unknown)  [NMP]
-- Bill Shelton (William.Shelton@cfpb.gov) (unofficial confirmed)  [NMP]
+- William Peterman, Board, (william.b.peterman@frb.gov) (confirmed) [CDC]
+- Rob Axtell, Mason, (rax222@gmu.edu) (confirmed)  [NMP]
+- Bill Shelton (William.Shelton@cfpb.gov) (confirmed)  [NMP]
