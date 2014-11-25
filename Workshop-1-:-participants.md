@@ -18,7 +18,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - Nathan Palmer
 - Pablo Winant
 
-# Visiting participants: 6 (4)
+# Visiting participants: 6 (3)
 
 - ~~Mario Miranda, miranda.4@osu.edu (canceled) : from Columbus  [PW]
 - Aguilar Romero, romero-aguilar.1@buckeyemail.osu.edu (confirmed) : from Columbus [PW]
@@ -27,7 +27,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - ~~Jesus Villaverde, jesusfv@econ.upenn.edu (No), from Philadelphia~~
 - ~~Eric Young, ey2d@virginia.edu, (No)~~
 
-# Local : 12 (5)
+# Local Area: 12 (7)
 
 - Sylvain Corlay, scorlay@bloomberg.net, (confirmed)  [PW]
 - Benjamin Kay, benjaminkay@gmail.com, (confirmed)  [CDC]
