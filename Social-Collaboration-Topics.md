@@ -57,7 +57,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
 
 * TOPIC: What about data?
     * Code for modeling is important, but so is code for data
-    * Could IMG contribute some API to a public subset of their data?
+    * Could IMF contribute some API to a public subset of their data (more a question for the IMF guys, not really an item for discussion here)? World bank is a good example of success here
     * We could provide convenient/idiomatic (i.e. lean on `pandas` in python, `DataFrames.jl` in Julia) interfaces to this API in chosen languages.
     * Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources
 
