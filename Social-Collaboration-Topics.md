@@ -56,7 +56,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * [MC: Pablo / Sylvain / Spencer / Chase -- essentially everyone likely has useful insight]
 
 * TOPIC: What about data?
-    * Code is important, but so is data
+    * Code for modeling is important, but so is code for data
     * Could IMG contribute some API to a public subset of their data?
     * We could provide convenient/idiomatic (i.e. lean on `pandas` in python, `DataFrames.jl` in Julia) interfaces to this API in chosen languages.
     * Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources
