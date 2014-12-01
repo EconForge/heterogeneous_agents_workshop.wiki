@@ -52,8 +52,14 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
 * TOPIC: How to make toolkit universally available?
     * We would like the tools to be quickly usable by anyone. One suggestion is to build a Python stack organized with conda, and explicitly outline the requirements.
     * Another approach is to build out a virtual machine a la Michael Creel
+        * One option here would be to create a docker image for local installation as well as aws/gcloud images for cloud-based execution (can also be built on docker images).
     * [MC: Pablo / Sylvain / Spencer / Chase -- essentially everyone likely has useful insight]
 
+* TOPIC: What about data?
+    * Code is important, but so is data
+    * Could IMG contribute some API to a public subset of their data?
+    * We could provide convenient/idiomatic (i.e. lean on `pandas` in python, `DataFrames.jl` in Julia) interfaces to this API in chosen languages.
+    * Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources
 
 * TOPIC: Licenses for code?  
     * We don't want to discourage usage.
