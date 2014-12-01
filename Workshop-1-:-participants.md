@@ -30,6 +30,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 # Local Area: 12 (8)
 
 - Sylvain Corlay, scorlay@bloomberg.net, (confirmed)  [PW]
+- Madeka Dhruv, (confirmed) [PW]
 - Benjamin Kay, benjaminkay@gmail.com, (confirmed)  [CDC]
 - Gary Anderson, gary.anderson@frb.gov, (confirmed)  [CDC]
 - John Rust, jr1393@georgetown.edu, (status unknown)  [CDC]
@@ -37,7 +38,7 @@ The number of participants (=organizers + visiting + local) is restricted to be 
 - Bob Tetlow, robert.j.tetlow@frb.gov, (unofficial tentative confirmed) [CDC]
 - Yuya Takahashi, ytakahashi@jhu.edu, (confirmed) [CDC]
 - Mark Flood, OFR, (Mark.Flood@treasury.gov) (unknown)  [NMP]
-- Danny Barth, OFR, (Daniel.Barth@treasury.gov) (unknown)  [CDC]
+- Danny Barth, OFR, (Daniel.Barth@treasury.gov) (declined)  [CDC]
 - William Peterman, Board, (william.b.peterman@frb.gov) (confirmed) [CDC]
 - Rob Axtell, Mason, (rax222@gmu.edu) (confirmed)  [NMP]
 - Bill Shelton (William.Shelton@cfpb.gov) (confirmed)  [NMP]
