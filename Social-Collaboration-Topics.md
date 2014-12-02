@@ -31,6 +31,14 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * Getting a strong early showing of good models (eg at "public launch" -- quant-econ, stackexchange as good example)
         * A theme will be, "examples drive development" -- replication, new research (incl. dissertations, current research, policy models)
 
+    * A lesson from StackExchange: get people to make specific, time-limited contributions. 
+        * What might these look like for professional economists? Egs:
+            * mentoring commitment, as below
+            * posting code: advisers commit to make it a condition of dissertation acceptance that students post code in particular form.
+            * commit to posting HW code archives
+            * Nominate selves as "gurus"  for topics (eg interpolation)
+            * Q: what are others?
+
     * Graduate students are the great "natural resource" here - How to attract/encourage their participation?
         * Advisors
         * Student awards (SCE/CEF)-style awards for particularly useful/desired models
