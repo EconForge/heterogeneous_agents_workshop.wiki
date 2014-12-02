@@ -163,6 +163,29 @@ Compared to the preceding Euler equation, this formulation saves computational
 time by removing to solve a nonlinear to get the controls implicitly defined by
 the Euler equation.
 
+## Terminal conditions
+
+    - name: `terminal_control`
+    - short name: `f_T`
+
+When solving a model over a finite number $T$ of periods, there must be a
+terminal condition defining the controls for the last period.
+This is a function $f^T$ such that:
+
+$0 = f^T(s_T, x_T)$
+
+## Terminal conditions
+
+    - name: `terminal_control_2`
+    - short name: `f_T_2`
+
+When solving a model over a finite number $T$ of periods, there must be a
+terminal condition defining the controls for the last period.
+This is a function $f^{T,\star}$ such that:
+
+$x_T = f^{T,\star}(s_T)$
+
+
 
 ## Auxiliary variables
 
@@ -322,16 +345,43 @@ variables $y_t$ using a function $a$ such that:
 
 $y_t = a(m_t,s_t, x_t)$
 
+## Terminal conditions
+
+    - name: `terminal_control`
+    - short name: `f_T`
+
+When solving a model over a finite number $T$ of periods, there must be a
+terminal condition defining the controls for the last period.
+This is a function $f^T$ such that:
+
+$x_T = f^T(m_T, s_T)$
+
+## Terminal conditions (explicit)
+
+    - name: `terminal_control`
+    - short name: `f_T_2`
+
+When solving a model over a finite number $T$ of periods, there must be a
+terminal condition defining the controls for the last period.
+This is a function $f^{T,\star}$ such that:
+
+$f^{T,\star}(m_T, s_T, x_T)$
+
+
 
 
 # Misc
 
 ## Variables
 
-For DTCSCC and DTMSCC models, the following variable types can be used (abbreviation in parenthesis):
+For DTCSCC and DTMSCC models, the following list variable types can be used (abbreviation in parenthesis):
 Required:
 - `states` (`s`)
 - `controls` (`x`)
+For DTCSCC only:
+- `shocks` (`e`)
+For DTMSCC only:
+- `markov_states` (`m`)
 Optional:
 - `auxiliaries` (`y`)
 - `values` (`v`)
@@ -356,11 +406,33 @@ depending no the functions that are specified.
 | Parameterized expectations (3) |              | (d,g,h)       |    (d,g,h)   |
 | Endogeneous gridpoints         |              |               | (d,d_s,g,h)  |
 
+## Additional informations
 
+### calibration
 
+In general, the models will depend on a series of scalar parameters.
+A reference value for the endogeneous variables is also used, for instance
+to define the steady-state. We call a "calibration" a list of values for
+all parameters and steady-state.
+
+### state-space
+
+When a global solution is computed, continuous states need to be bounded.
+This can be done by specifying an n-dimensional box for them.
+
+Usually one also want to specify a finite grid, included in this grid
+and the interpolation method used to evaluate between the grid points.
+
+### specification of the shocks
+
+For DTCSCC models, the shocks follow an i.i.d. series of random variables.
+If the shock is normal, this one is characterized by a covariance matrix.
+
+For DTMSCC models, exogenous shocks are specified by a two matrices P and Q,
+containing respectively a list of nodes and the transition probabilities.
 
 ## Remarks
 
-Some autodetection is possible.
-
-# API standard
+Some autodetection is possible. For instance, some equations appearing in
+`f` fonctions, can be promoted (or downgraded) to expectational equation, based
+on incidence analysis.
