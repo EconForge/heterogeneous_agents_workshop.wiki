@@ -8,6 +8,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
         * Collaborative events
 
     2. How to identify next round of modules/topics needed?
+        * "Building the plane"
         * again drive everything with examples
 
 
@@ -19,7 +20,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * Our contribution: two models in progress now; ideas for models which may be useful at CFPB
 
 
-* TOPIC: Platforms for collaboration? Issues with Uptake? The CFPB experience.  [Bill kicks off]
+* TOPIC: Platforms for collaboration? Issues with Uptake? The CFPB experience.  [Bill Shelton]
     * What tools to foster collaboration here? What infrastracture?
     * Bill talks about general topics and experiences at CFPB
     * Open-source issues with uptake and collaboration
@@ -31,7 +32,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * Getting a strong early showing of good models (eg at "public launch" -- quant-econ, stackexchange as good example)
         * A theme will be, "examples drive development" -- replication, new research (incl. dissertations, current research, policy models)
 
-    * A lesson from StackExchange: get people to make specific, time-limited contributions. 
+    * A lesson from StackExchange: get people to make specific, time-limited contributions.
         * What might these look like for professional economists? Egs:
             * mentoring commitment, as below
             * posting code: advisers commit to make it a condition of dissertation acceptance that students post code in particular form.
