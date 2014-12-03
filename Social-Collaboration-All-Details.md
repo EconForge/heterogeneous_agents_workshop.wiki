@@ -7,24 +7,20 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
 * Intro: survey/preview topics for which we will have roundtable discussions. Two main questions here.  [Nathan]
 
     1. How to identify current and future modules that a toolset might need?
-        * "Building the plane"
+        * "Building the plane as we fly it."
         * Drive everything with examples
         * Heterogeneous-agent models as the core, starting point
+        * Data and code standards
 
     2. How do we get more people involved? How to promote collaborative development?
         * Platforms for collaboration, licenses
         * Incentives to develop frameworks for how to modularize code (API?), participate, and give back
         * Commitment from researchers and and graduate students
-        * Data?
 
     3. Organizing the Community / Beyond Heterogeneous Agents / Next Steps
         * Reproducible research
         * Publication model :  citations and peer review for code
         * Collaborative events
-
-    [4. *** Wrap up, and announcement for coding. *** ]
-    [   *** Next steps for conference: suggestions of ideas, etc for summer]
-
     * Time: 16:00-16:05
 
 
@@ -33,18 +29,36 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * Poll researchers: models/ideas which would be good to see in same framework? (eg. bequests)
     * Poll research organizations: "what are current toolkit implementation needs? What would be useful to have?"
     * What are the modules implied by such examples?
-        * Our modules:  [fill in from Chris email]
+        * Our modules so far:
+        * Solving DSOP models (VFI, policy function iteration, etc)
+        * Taking expectations across stochastic distributions
+        * Representing multidimensional surfaces (policy functions; value functions; etc)
+        * Tools for smoothing out lumpy choices (e.g., search)
+        * Monte Carlo (integrated with expectations) simulation
+        * Indirect inference
+
+    * This is essentially suggesting an API. We need a deliberate intention to represent inputs and outputs broadly. Q: who will work on this?
+        * One (repeated) answer: it emerges from examples
+
+    * Note that this applies to data as well as solution code itself. Which brings us to...
+
+    * For data:
+        * Data APIs for a public subsets of data? (example: World bank, SF Fed)
+        * We could provide convenient/idiomatic (i.e. lean on `pandas` in python, `DataFrames.jl` in Julia) interfaces to this API in chosen languages.
+        * Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources
+
     * Our contribution: two models in progress now. MicroDSOP lecture notes with estimation of risk aversion, time discounting, and Krusell-Smith with realistic income processes and death. Additional models which may be useful at the CFPB.
-    * Time: 16:05-16:20
+    * Time: 16:05-16:25
 
-
-* TOPIC: Platforms for collaboration? Issues with Uptake? The CFPB experience.  [Bill Shelton]
+--------------------------------------------------------------------------------------------
+* TOPIC: Platforms for collaboration? Issues with Uptake? The CFPB experience.  [Moved to lunch] [Bill Shelton]
     * What tools to foster collaboration here? What infrastracture?
     * Open-source issues with uptake and collaboration
     * General topics and experiences at CFPB
     * Licensing issues?
         * We don't want to discourage usage.
-    * Time: 16:20-16:40
+
+--------------------------------------------------------------------------------------------
 
 
 * TOPIC: How to informally incentivize professional participation?  Options include:         [Chris and Nathan]
@@ -61,23 +75,21 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
         * Advisors
         * Student awards (SCE/CEF)-style awards for particularly useful/desired models
         * "Bounties"  ("micro-funding" - suggests "comp econ clearinghouse" organization tomorrow.)
-        * Mentoring of model areas by experienced researchers (*not* advising)
-                * Experienced researchers adopt code areas, agree to "mentor" graduate students who build out tools in this area. Mentors are not responsible for dissertation, but rather final integrity of code -- act as expert reference for when something particularly unsolvable
+        * Mentoring of model areas: Experienced researchers adopt code areas, agree to "mentor" graduate students who build out tools in this area. Mentors are not responsible for dissertation, but rather final integrity of code -- act as expert reference for when something particularly unsolvable
         * Q: what are others?
 
     * Ask people who *use* code from archive to publish paper, re-post code to site after publication
         * gift exchange
         * Collaboration with journals to fulfill code posting/commenting/testing requirements if toolkit is used.
 
-
     * Collaborate with Replication Wiki to encourage replication with a toolkit?
     * Peer review and citations of code -- next topic. "If you cite it they will come."
-    * Time: 16:40-17:00
+    * Time: 16:25-16:50
 
 
 
 * Topic: Next Steps / Organizing the Community / Beyond Heterogeneous Agents    [MC: Pablo]
-    * Time: 17:00 - 17:15
+    * Time: 16:50 - 17:15
 
     * TOPIC: Citations and peer review of code [MC: Pablo]
         * example of JSS: open journal with citations for code via "vignettes" posted to CRAN
@@ -94,13 +106,13 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
 
             * Simpler approach: establish permanent place to host code online, and get top journals to agree that hosting here will fulfill their code-posting requirements. Thus models which use toolkit inherit a lot of pre-done work as far as commenting, testing, documenting, formatting.
 
-
     * Topic: Events to foster participation?     [Pablo]
         * Hackathons, Google Summer of Code, "EconExchange"
 
     * Topic: Umbrella Organizations? How to collaborate with many stakeholders?     [Pablo]
         * Partner who already exists?
         * Much minutia comes into
+
 
 
 ### Additional Topics if Time Permits:
@@ -112,8 +124,9 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
 
 
 * TOPIC: What about data?       [Spencer]
+    * A natural extension of the indirect inference portion aspect of estimation.
     * Code for modeling is important, but so is code for data
-    * Could IMF contribute some API to a public subset of their data (more a question for the IMF guys, not really an item for discussion here)? World bank is a good example of success here
+    * Data APIs for a public subsets of data? (example: World bank, SF Fed)
     * We could provide convenient/idiomatic (i.e. lean on `pandas` in python, `DataFrames.jl` in Julia) interfaces to this API in chosen languages.
     * Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources
 
@@ -125,5 +138,5 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
 
 
 * Nature of next steps
-    * eg. connect with SCE
+    * eg. connect with organizations about prizes, bounties, etc. (Identify organizations)
     * S.E. collaboration

@@ -1,0 +1,195 @@
+<h1 id="social-collaboration-detailed-topics">Social Collaboration: Detailed Topics</h1>
+<p>Scheduled Time:  16:00-17:15</p>
+<p>We will be doing two things at once: brainstorming each of the topics, and fleshing out further important topics for a projected future conference.</p>
+<ul>
+<li><p>Intro: survey/preview topics for which we will have roundtable discussions. Two main questions here.  [Nathan]</p>
+<ol>
+<li><p>How to identify current and future modules that a toolset might need?</p>
+<ul>
+<li>"Building the plane as we fly it."</li>
+<li>Drive everything with examples</li>
+<li>Heterogeneous-agent models as the core, starting point</li>
+<li>Data and code standards</li>
+</ul>
+</li>
+<li><p>How do we get more people involved? How to promote collaborative development?</p>
+<ul>
+<li>Platforms for collaboration, licenses</li>
+<li>Incentives to develop frameworks for how to modularize code (API?), participate, and give back</li>
+<li>Commitment from researchers and and graduate students</li>
+</ul>
+</li>
+<li><p>Organizing the Community / Beyond Heterogeneous Agents / Next Steps</p>
+<ul>
+<li>Reproducible research</li>
+<li>Publication model :  citations and peer review for code</li>
+<li>Collaborative events</li>
+</ul>
+</li>
+<li>Time: 16:00-16:05</li>
+</ol>
+</li>
+</ul>
+<ul>
+<li><p>TOPIC: What is list of models we'd like to see, now or in next 9-36 months, produced with a toolkit? [MC: Chris and Nathan]</p>
+<ul>
+<li>Everyone likes wishlists.</li>
+<li>Poll researchers: models/ideas which would be good to see in same framework? (eg. bequests)</li>
+<li>Poll research organizations: "what are current toolkit implementation needs? What would be useful to have?"</li>
+<li><p>What are the modules implied by such examples?</p>
+<ul>
+<li>Our modules so far:</li>
+<li>Solving DSOP models (VFI, policy function iteration, etc)</li>
+<li>Taking expectations across stochastic distributions</li>
+<li>Representing multidimensional surfaces (policy functions; value functions; etc)</li>
+<li>Tools for smoothing out lumpy choices (e.g., search)</li>
+<li>Monte Carlo (integrated with expectations) simulation</li>
+<li>Indirect inference</li>
+</ul>
+</li>
+<li><p>This is essentially suggesting an API. We need a deliberate intention to represent inputs and outputs broadly. Q: who will work on this?</p>
+<ul>
+<li>One (repeated) answer: it emerges from examples</li>
+</ul>
+</li>
+<li><p>Note that this applies to data as well as solution code itself. Which brings us to...</p>
+</li>
+<li><p>For data:</p>
+<ul>
+<li>Data APIs for a public subsets of data? (example: World bank, SF Fed)</li>
+<li>We could provide convenient/idiomatic (i.e. lean on <code style="font-family: 'DejaVu Sans Mono';">pandas</code> in python, <code style="font-family: 'DejaVu Sans Mono';">DataFrames.jl</code> in Julia) interfaces to this API in chosen languages.</li>
+<li>Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources</li>
+</ul>
+</li>
+<li><p>Our contribution: two models in progress now. MicroDSOP lecture notes with estimation of risk aversion, time discounting, and Krusell-Smith with realistic income processes and death. Additional models which may be useful at the CFPB.</p>
+</li>
+<li>Time: 16:05-16:25</li>
+</ul>
+</li>
+</ul>
+<hr>
+<ul>
+<li>TOPIC: Platforms for collaboration? Issues with Uptake? The CFPB experience.  [Moved to lunch] [Bill Shelton]<ul>
+<li>What tools to foster collaboration here? What infrastracture?</li>
+<li>Open-source issues with uptake and collaboration</li>
+<li>General topics and experiences at CFPB</li>
+<li>Licensing issues?<ul>
+<li>We don't want to discourage usage.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<ul>
+<li><p>TOPIC: How to informally incentivize professional participation?  Options include:         [Chris and Nathan]</p>
+<ul>
+<li><p>A lesson from StackExchange: get people to make specific, serious, but time-limited contributions.</p>
+</li>
+<li><p>What might these look like for professional economists? Egs:</p>
+<ul>
+<li>mentoring commitment, as below</li>
+<li>posting code: advisers commit to make it a condition of dissertation acceptance that students post code in particular form.</li>
+<li>commit to posting select HW code archives</li>
+<li>Nominate selves as "gurus" for topics (eg. interpolation, TD learning) for development sprints</li>
+<li>Q: what are others?</li>
+</ul>
+</li>
+<li><p>Graduate students are the great "natural resource" here - How to attract/encourage their participation?</p>
+<ul>
+<li>Advisors</li>
+<li>Student awards (SCE/CEF)-style awards for particularly useful/desired models</li>
+<li>"Bounties"  ("micro-funding" - suggests "comp econ clearinghouse" organization tomorrow.)</li>
+<li>Mentoring of model areas: Experienced researchers adopt code areas, agree to "mentor" graduate students who build out tools in this area. Mentors are not responsible for dissertation, but rather final integrity of code -- act as expert reference for when something particularly unsolvable</li>
+<li>Q: what are others?</li>
+</ul>
+</li>
+<li><p>Ask people who <em>use</em> code from archive to publish paper, re-post code to site after publication</p>
+<ul>
+<li>gift exchange</li>
+<li>Collaboration with journals to fulfill code posting/commenting/testing requirements if toolkit is used.</li>
+</ul>
+</li>
+<li><p>Collaborate with Replication Wiki to encourage replication with a toolkit?</p>
+</li>
+<li>Peer review and citations of code -- next topic. "If you cite it they will come."</li>
+<li>Time: 16:25-16:50</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><p>Topic: Next Steps / Organizing the Community / Beyond Heterogeneous Agents    [MC: Pablo]</p>
+<ul>
+<li><p>Time: 16:50 - 17:15</p>
+</li>
+<li><p>TOPIC: Citations and peer review of code [MC: Pablo]</p>
+<ul>
+<li>example of JSS: open journal with citations for code via "vignettes" posted to CRAN</li>
+<li>idea of "computational appendix" or "computational letters" as low-cost e-jounral.</li>
+<li><p>discussion of IPython and IJulia as tools to do this.</p>
+</li>
+<li><p>Peer review and citations are the currency of research. If we can establish a channel for peer review and citation of code for toolkits, contribution may follow naturally. Any channel should be low-cost to implement, low-cost to execute, and employ a medium that is natural to the subject matter.</p>
+<ul>
+<li>For example, a "Computational Letters" appendix in JEDC or CE (or related) with IPython or IJulia notebooks.</li>
+<li>low-cost implementation: add 1-2 pages to end of issue: title, two-line abstract, and link to a notebook "code vignette" (a la JSS)</li>
+<li>low-cost execution: establish simple code comment and testing conventions (docstrings, simple unit tests) to lower review costs</li>
+<li>establish permanent place to host e-publications [github, internet archive, arxiv.org]</li>
+<li>establish simple formatting conventions</li>
+<li><p>Thus peer review and citations happen in familiar way -- essentially "hacking"/piggy-backing on the traditional publication model.</p>
+</li>
+<li><p>Simpler approach: establish permanent place to host code online, and get top journals to agree that hosting here will fulfill their code-posting requirements. Thus models which use toolkit inherit a lot of pre-done work as far as commenting, testing, documenting, formatting.</p>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p>Topic: Events to foster participation?     [Pablo]</p>
+<ul>
+<li>Hackathons, Google Summer of Code, "EconExchange"</li>
+</ul>
+</li>
+<li><p>Topic: Umbrella Organizations? How to collaborate with many stakeholders?     [Pablo]</p>
+<ul>
+<li>Partner who already exists?</li>
+<li>Much minutia comes into</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="additional-topics-if-time-permits-">Additional Topics if Time Permits:</h3>
+<ul>
+<li>TOPIC: How to make toolkit universally available?       [MC: Sylvain / Spencer / Chase / Pablo]<ul>
+<li>We would like the tools to be quickly usable by anyone. One suggestion is to build a Python stack organized with conda, and explicitly outline the requirements.</li>
+<li>Another approach is to build out a virtual machine a la Michael Creel<ul>
+<li>One option here would be to create a docker image for local installation as well as aws/gcloud images for cloud-based execution (can also be built on docker images).</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>TOPIC: What about data?       [Spencer]<ul>
+<li>A natural extension of the indirect inference portion aspect of estimation.</li>
+<li>Code for modeling is important, but so is code for data</li>
+<li>Data APIs for a public subsets of data? (example: World bank, SF Fed)</li>
+<li>We could provide convenient/idiomatic (i.e. lean on <code style="font-family: 'DejaVu Sans Mono';">pandas</code> in python, <code style="font-family: 'DejaVu Sans Mono';">DataFrames.jl</code> in Julia) interfaces to this API in chosen languages.</li>
+<li>Provide similar API for other data sources (FRED, World-Bank, Fama-French, ect.) -- mostly just very small wrappers around existing code to provide unified interface across data sources</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>Topic: Stackoverflow for Economists?        [Nathan]<ul>
+<li>"Conspiring" for success of the official SE economics</li>
+<li>Private options if official one fails</li>
+<li>Private options for govt / researchers</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>Nature of next steps<ul>
+<li>eg. connect with organizations about prizes, bounties, etc. (Identify organizations)</li>
+<li>S.E. collaboration</li>
+</ul>
+</li>
+</ul>
