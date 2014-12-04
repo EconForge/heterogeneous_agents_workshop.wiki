@@ -15,9 +15,8 @@
     * providing a modeling language ?
         * extend Dynare
         * extend DRIMS models (yaml files)
-        * create a new language
+        * create a new language ?
     * providing a GUI ?
-    * top-down approach is no good, we want "seamless"
 
 
 # Providing an end-user software
@@ -63,6 +62,13 @@
         * learning models
         * discrete choices
 
+# Extend Dynare
+    * already has a macroprocessor to construct large scale models with many agents
+    * currently no way to capture nondifferentiabilities
+    * some models can be reformulated in terms of smoothly fluctuating quantitites
+    * the language could be extended to describe heterogeneous agents models
+      and solved with another algorithm
+
 # Sweet DRIMS, a common framework for many of these problems
 
     * DRIMS: Dolo-Recs-International-Model-Standard
@@ -95,12 +101,12 @@
         * syntaxic checks
         * a compiler equations->functions
 
-# Other option: extend Dynare
-    * already has a macroprocessor to construct large scale models with many agents
-    * currently no way to capture nondifferentiabilities
-    * some models can be reformulated in terms of smoothly fluctuating quantitites
-    * the language could be extended to describe heterogeneous agents models
-      and solved with another algorithm
+    * Challenges
+        * find the right level of generality
+            * track distribution or individuals
+            * evolution of population (death, entry/exit, etc.)
+        * keep a tractable structure
+        * express approximation / bounded rationality condition
 
 
 # Maybe it's a GUI that we really want ?
@@ -112,3 +118,8 @@
         standalone application, widget in Jupyter, webapp)
 
 # There is no such thing as a Top Down approach we want seamless transitions !
+    * powerful language
+    * + well-designed api at all levels
+    * + modular design
+    * + lots of feedback
+    * -> seamless transitions for everyone !
