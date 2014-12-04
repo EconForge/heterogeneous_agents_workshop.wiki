@@ -31,6 +31,7 @@ Intro: Preview topics for roundtable discussions. [MC: Nathan]
     * posting code: advisers make posting code a condition of dissertation acceptance
     * commit to posting select HW code archives
     * Nominate selves as "gurus" for topics (eg. interpolation, TD learning) for development sprints
+    * Post questions and answers to Stackexchange 
     * Q: what are others?
 
 * Graduate students are the great "natural resource" here. How to attract/encourage their participation?

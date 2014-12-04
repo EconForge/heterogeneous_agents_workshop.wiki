@@ -72,6 +72,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * posting code: advisers commit to make it a condition of dissertation acceptance that students post code in particular form.
     * commit to posting select HW code archives
     * Nominate selves as "gurus" for topics (eg. interpolation, TD learning) for development sprints
+    * Post questions and answers to Stackexchange in a "sprint"
     * Q: what are others?
 
 * Graduate students are the great "natural resource" here - How to attract/encourage their participation?
