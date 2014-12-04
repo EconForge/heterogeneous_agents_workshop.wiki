@@ -113,6 +113,7 @@ We will be doing two things at once: brainstorming each of the topics, and flesh
     * Hackathons, Google Summer of Code, "EconExchange"
 
 * Umbrella Organizations? How to collaborate with many stakeholders?     [Pablo]
+    * Positive spillovers
     * Partner who already exists?
     * Much minutia comes into play here
 
