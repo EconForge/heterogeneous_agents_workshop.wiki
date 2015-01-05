@@ -136,7 +136,7 @@ $z_t = E_t \left[  h(s_{t|1},x_{t|1}) \right]$
 
 The vector of generalized explicit expectations $z_t$ is defined by a function $h^{\star}$ such that:
 
-$z_t = E_t \left[  h^{\star}(s_t,x_t,s_{t|1},x_{t|1}) \right]$
+$z_t = E_t \left[  h^{\star}(s_t,x_t,e_{t|1},s_{t|1},x_{t|1}) \right]$
 
 ### Euler equation with explicit equations
 
