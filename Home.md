@@ -1,5 +1,5 @@
 <a name='overview'/>
-<b>Heterogeneous-Agent Computation</b> (HAC) is a wiki space for participants in the Heterogeneous-Agent Computation group to track efforts and ideas related to the HAC toolkit.
+<b>Heterogeneous-Agent Computation</b> is a wiki space for participants in the Heterogeneous-Agent Computation (HAC) group to track efforts and ideas related to the HAC toolkit.
 
 Researchers should spend their valuable time producing research, not reinventing the wheel when it comes to computational tools. The main goals of the project are to produce toolkits which are:
 * Easy to use
