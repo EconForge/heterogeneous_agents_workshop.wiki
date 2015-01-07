@@ -1,6 +1,4 @@
-This is a simple "wishlist" of models to build. These are the examples which will drive the development of an API for the bottom-up project.
-
-See the Zotero group linked in the sidebar for a more detailed list.
+This is a simple "wishlist" of models to build. These are the examples which will drive the development of an API for the bottom-up project. See the Zotero group linked in the sidebar for a more detailed list.
 
 
 ## Models

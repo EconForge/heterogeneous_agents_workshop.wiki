@@ -15,6 +15,10 @@ The challenges to formulating a general purpose framework are formidable.  But g
 A natural interaction between the "bottom up" and the "top down" approaches is that when the top down approach reaches the point of needing algorithms to solve specific problems, it is to be hoped that such algorithms might already have been contributed to the bottom up part of the project.
 
 
+## Presentation
+
+Presentation can be found [here](https://prezi.com/7i7p6dqbsib-/workshop-on-heterogeneous-agents-top-down-approach/). 
+
 <a name='important-questions'/>
 ## Important Questions
 
