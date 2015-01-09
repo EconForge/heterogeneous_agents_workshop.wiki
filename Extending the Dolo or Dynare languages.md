@@ -2,6 +2,7 @@
 
 
 Dynare models are described in text files, that list all equations of the model, as well as the according paramater values. This has proven extremely useful to separate the model design from the implementation of its solution.
+
 Inspired by these approach, [dolo](https://github.com/EconForge/dolo) uses simple yaml files to represent models that can be solved on a small state-space. Several types of models can be solved with different characteristics (discrete states/continuous states, etc.). The up-to-date classification is available [here](https://github.com/EconForge/dolo/wiki/Model-specification).
 A given type of model contains several types of equations (transition and transition equations for instance). See for example the [rbc model](https://github.com/EconForge/dolo/examples/models/rbc.yaml).
 
