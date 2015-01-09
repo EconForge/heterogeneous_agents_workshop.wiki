@@ -1,15 +1,17 @@
-# Extending the dolo language
+# Extension of modeling languages
 
-[dolo](https://github.com/EconForge/dolo) uses simple yaml files to represent models that can be solved on a small state-space. Several types of models can be solved with different characteristics (discrete states/continuous states, etc.). The up-to-date classification is available [here](https://github.com/EconForge/dolo/wiki/Model-specification).
+
+Dynare models are described in text files, that list all equations of the model, as well as the according paramater values. This has proven extremely useful to separate the model design from the implementation of its solution.
+Inspired by these approach, [dolo](https://github.com/EconForge/dolo) uses simple yaml files to represent models that can be solved on a small state-space. Several types of models can be solved with different characteristics (discrete states/continuous states, etc.). The up-to-date classification is available [here](https://github.com/EconForge/dolo/wiki/Model-specification).
 A given type of model contains several types of equations (transition and transition equations for instance). See for example the [rbc model](https://github.com/EconForge/dolo/examples/models/rbc.yaml).
 
-One open question is whether an heterogeneous agents model can be described generically by a small number of equation types. For instance there can be equations for the individual optimization program and some others for the aggregate equilibrium equations. If a general enough description can be found (in other words a model API), then it becomes easy to extend the yaml descriptions to a broader class of models and possibly to reuse dolo's compiler logic.
+The open question is whether an heterogeneous agents model can be described generically by a small number of equation types. For instance there can be equations for the individual optimization program and some others for the aggregate equilibrium equations. If a general enough description can be found (in other words a model API), then it becomes easy to extend the yaml descriptions to a broader class of models and possibly to reuse dolo's compiler logic.
 
-The important part here is really the model definition. Once we have it, it could be also be implemented by extending Dynare's language to allow for other types of blocks in addition to the model one.
+The important part here is really the model definition. Once we have it, it could as well be implemented by extending Dynare's language to allow for other types of blocks in addition to the model one.
 
-Here are some mock examples of what a yaml file for heterogeneous agents could look like. All following examples consist in an agent problem and in another file containing the market equilibrium.
+Here are some mock examples of what a yaml file for heterogeneous agents could look like. They are inspired by current Dolo syntax that is comparatively easier to extend. All following examples consist in an agent problem and in another file containing the market equilibrium.
 
-- Consumption savings (the partial equilibrium problem):    \
+- Consumption savings (the partial equilibrium problem):
 
   https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
 
