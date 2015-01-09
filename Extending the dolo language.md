@@ -7,9 +7,11 @@ One open question is whether an heterogeneous agents model can be described gene
 
 Here are some mock examples of what such a file could look like. Note that the separation `---` is interpreted as a separation between two file streams. All following examples consist in an agent problem and in another file containing the market equilibrium.
 
-Bewley: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings_bewley.yaml
-Ayiagari: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
-Krussel-smith: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/krussell_smith.yaml
+- Bewley: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings_bewley.yaml
+
+- Ayiagari: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
+
+- Krussel-smith: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/krussell_smith.yaml
 
 
 # Tentative specification:
