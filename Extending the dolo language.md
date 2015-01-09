@@ -5,16 +5,22 @@ A given type of model contains several types of equations (transition and transi
 
 One open question is whether an heterogeneous agents model can be described generically by a small number of equation types. For instance there can be equations for the individual optimization program and some others for the aggregate equilibrium equations. If a general enough description can be found (in other words a model API), then it becomes easy to extend the yaml descriptions to a broader class of models and possibly to reuse dolo's compiler logic.
 
-Here are some mock examples of what such a file could look like. Note that the separation `---` is interpreted as a separation between two file streams. All following examples consist in an agent problem and in another file containing the market equilibrium.
+The important part here is really the model definition. Once we have it, it could be also be implemented by extending Dynare's language to allow for other types of blocks in addition to the model one.
 
-- Bewley: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings_bewley.yaml
+Here are some mock examples of what a yaml file for heterogeneous agents could look like. Note that the separation `---` is interpreted as a separation between two file streams. All following examples consist in an agent problem and in another file containing the market equilibrium.
 
-- Ayiagari: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
+- Consumption savings (the partial equilibrium problem): https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
 
-- Krussel-smith: https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/krussell_smith.yaml
+- Bewley economy. Same problem for each agents, but the interest rate, taken as a fixed parameter by all agents is defined in general equilibrium. The part defining the central markets is separated by `---` as is standard with `yaml` files.
+
+https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings_bewley.yaml
+
+- Krussel-smith model: more complicated since one needs to define the the state-space used by all agents.
+
+https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/krussell_smith.yaml
 
 
-# Tentative specification:
+# General comments:
 
 A heterogeneous agents model consists in:
 
@@ -29,6 +35,9 @@ A heterogeneous agents model consists in:
     - agregators ?
 - solution assumption:
     - invariant equilibrium
-    - bounded rationality
+    - bounded rationality to limit the size of the state space
+
+A question that was discussed during the meeting was how to deal with OLG models or with models involving discrete choices. It looks like both would involve agents switching between categories and as a result some kind of transition of agents between groups, which requires extra-thought.
+In the former case, it is possible to consider the age of an individual as an idiosyncratic state, in which case each always always remains of the same type.
 
 
