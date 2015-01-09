@@ -7,17 +7,19 @@ One open question is whether an heterogeneous agents model can be described gene
 
 The important part here is really the model definition. Once we have it, it could be also be implemented by extending Dynare's language to allow for other types of blocks in addition to the model one.
 
-Here are some mock examples of what a yaml file for heterogeneous agents could look like. Note that the separation `---` is interpreted as a separation between two file streams. All following examples consist in an agent problem and in another file containing the market equilibrium.
+Here are some mock examples of what a yaml file for heterogeneous agents could look like. All following examples consist in an agent problem and in another file containing the market equilibrium.
 
-- Consumption savings (the partial equilibrium problem): https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
+- Consumption savings (the partial equilibrium problem):    \
+
+  https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings.yaml
 
 - Bewley economy. Same problem for each agents, but the interest rate, taken as a fixed parameter by all agents is defined in general equilibrium. The part defining the central markets is separated by `---` as is standard with `yaml` files.
 
-https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings_bewley.yaml
+  https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/consumption_savings_bewley.yaml
 
 - Krussel-smith model: more complicated since one needs to define the the state-space used by all agents.
 
-https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/krussell_smith.yaml
+  https://github.com/EconForge/heterogeneous_agents_workshop/blob/master/examples/krussell_smith.yaml
 
 
 # General comments:
