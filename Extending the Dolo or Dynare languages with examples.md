@@ -1,4 +1,4 @@
-# Extension of modeling languages
+# Extending the Dolo or Dynare languages
 
 
 Dynare models are described in text files, that list all equations of the model, as well as the according paramater values. This has proven extremely useful to separate the model design from the implementation of its solution.
