@@ -16,12 +16,7 @@
 **Top-Down Approach**
 * [[Overview|top-down#overview]]
 * [[Top-down-topics]]
-* [[Model-classification-(DRIMS)]]
-* Examples of Model Definitions
-  * [[Krusell-Smith | krussell_smith.yaml]]
-  * [[Consumption-Savings | consumption_savings.yaml]]
-  * [[Consumption-Savings, Bewley | consumption_savings_bewley.yaml]]
-  * [[Heterogeneous Model Classification Notes | Model-classification-(Heterogeneous)]]
+* [[Extending-the-dolo-or-dynare-languages]]
 * [[Future Examples to Produce|models-to-build]]
 * [[Important Questions|top-down#important-questions]]
 
