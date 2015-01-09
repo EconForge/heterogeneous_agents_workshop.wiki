@@ -16,7 +16,7 @@
 **Top-Down Approach**
 * [[Overview|top-down#overview]]
 * [[Top-down-topics]]
-* [[Extending-the-dolo-or-dynare-languages]]
+* [[Extending the Dolo or Dynare languages with examples]]
 * [[Future Examples to Produce|models-to-build]]
 * [[Important Questions|top-down#important-questions]]
 
