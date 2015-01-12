@@ -31,7 +31,7 @@ This is a simple "wishlist" of models to build. These are the examples which wil
 
 * [ ] [Storesletten-Telmer-Yaron 2007]: "Asset Pricing with Idiosyncratic Risk and Overlapping Generations," Review of Economic Dynamics.
 
-#### Canonical Core Macro Models
+#### Canonical Core Models
 
 These models aim to incorporate a handful of classic papers, for example, as covered by most 1st and 2nd year PhD courses. The goal is to incentivize instructors to assign problem sets based on code made available through the website, thus encouraging new researchers to pay the "entry cost" early for using what will hopefully be a standarized toolkit. Eventually this section may include suggested homework problem sets to encourage this.
 
