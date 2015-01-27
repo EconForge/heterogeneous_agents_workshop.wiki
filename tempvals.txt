@@ -1,4 +1,0 @@
-#X-Axis
-[[X-Axis|axis-labels#X-Axis]]
-<a name='touch-events'/>
-##Touch Events
